@@ -1,0 +1,60 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+.vscode/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .packages file is deprecated.
+.packages
+
+# GNU Emacs Id-utils
+ID
+
+# Build artifacts
+build/
+
+# Android related
+.gradle/
+local.properties
+*.apk
+*.ap_
+*.dex
+*.flat
+gen/
+Captures/
+.externalNativeBuild/
+.cxx/
+*.keystore
+!debug.keystore
+
+# iOS/macOS related
+DerivedData/
+Archives/
+*.hmap
+*.ipa
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+Pods/
+Podfile.lock
+.pub-cache/
+
+# Flutter/Dart related
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
